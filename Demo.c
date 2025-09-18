@@ -2,4 +2,5 @@
 void main()
 {
 printf("Hello All\n");
+printf("How are you\n");
 }
